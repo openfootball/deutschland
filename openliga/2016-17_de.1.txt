@@ -1,0 +1,1360 @@
+###
+#  converted from openligadb.de json to Football.TXT
+#    for source, see https://api.openligadb.de/getmatchdata/bl1/2016
+
+= 1. Fußball-Bundesliga 2016/2017
+
+▪ 1. Spieltag
+Fri Aug 26 2016
+  20:30  FC Bayern München        v SV Werder Bremen           6-0 (2-0)  @ Allianz Arena, München,  Att: 75000
+            (1-0  Xabi Alonso 8'
+             2-0  Robert Lewandowski 13'
+             3-0  Robert Lewandowski 46'
+             4-0  Philipp Lahm 66'
+             5-0  Frank Ribery 73'
+             6-0  Robert Lewandowski 77' (p))
+Sat Aug 27
+  15:30  Borussia Dortmund        v 1. FSV Mainz 05            2-1 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (1-0  Pierre-Emerick Aubameyang 17'
+             2-0  Pierre-Emerick Aubameyang 89' (p)
+             2-1  Yoshinori Muto 90+2')
+         1. FC Köln               v SV Darmstadt 98            2-0 (1-0)  @ Rheinenergie Stadion, Köln,  Att: 50000
+            (1-0  Marcel Risse 11'
+             2-0  Anthony Modeste 61')
+         Hamburger SV             v FC Ingolstadt 04           1-1 (1-0)  @ Volksparkstadion, Hamburg,  Att: 50107
+            (1-0  Bobby Wood 30'
+             1-1  Lukas Hinterseer 79')
+         FC Augsburg              v VfL Wolfsburg              0-2 (0-1)  @ WWK-Arena, Augsburg,  Att: 26172
+            (0-1  Daniel Didavi 35'
+             0-2  Ricardo Rodriguez 89')
+         Eintracht Frankfurt      v FC Schalke 04              1-0 (1-0)  @ Commerzbank-Arena, Frankfurt,  Att: 47000
+            (1-0  Alexander Meier 13')
+  18:30  Borussia Mönchengladbach v Bayer 04 Leverkusen        2-1 (1-0)  @ Borussia Park, Mönchengladbach,  Att: 52183
+            (1-0  Andre Hahn 45+1'
+             1-1  Joel Pohjanpalo 79'
+             2-1  Lars Stindl 85')
+Sun Aug 28
+  15:30  Hertha BSC               v SC Freiburg                2-1 (0-0)  @ Olympiastadion, Berlin,  Att: 41648
+            (1-0  Vladimir Darida 62'
+             1-1  Nicolss Höfler 90+3'
+             2-1  Julian Schieber 90+5')
+  17:30  TSG Hoffenheim           v RB Leipzig                 2-2 (0-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 24188
+            (1-0  Lukas Rupp 55'
+             1-1  Dominik Kaiser 58'
+             2-1  Mark Uth 83'
+             2-2  Marcel Sabitzer 90')
+
+▪ 2. Spieltag
+Fri Sep 9
+  20:30  FC Schalke 04            v FC Bayern München          0-2 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 62271
+            (0-1  Robert Lewandowski 81'
+             0-2  J. Kimmich 90+2')
+Sat Sep 10
+  15:30  Bayer 04 Leverkusen      v Hamburger SV               3-1 (0-0)  @ BayArena, Leverkusen,  Att: 30210
+            (0-1  Bobby Wood 58'
+             1-1  Joel Pohjanpalo 79'
+             2-1  Joel Pohjanpalo 90+1'
+             3-1  Joel Pohjanpalo 90+4')
+         VfL Wolfsburg            v 1. FC Köln                 0-0 (0-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 29067
+         FC Ingolstadt 04         v Hertha BSC                 0-2 (0-1)  @ Audi-Sportpark, Ingolstadt,  Att: 14100
+            (0-1  Vedad Ibisevic 8'
+             0-2  Julian Schieber 86')
+         SV Darmstadt 98          v Eintracht Frankfurt        1-0 (0-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17000
+            (1-0  Sandro Sirigu 90')
+         SC Freiburg              v Borussia Mönchengladbach   3-1 (0-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (0-1  Thorgan Hazard 35'
+             1-1  Maximilian Philipp 54'
+             2-1  Maximilian Philipp 85'
+             3-1  Nils Petersen 88' (p))
+  18:30  RB Leipzig               v Borussia Dortmund          1-0 (0-0)  @ Red Bull Arena, Leipzig,  Att: 42959
+            (1-0  Naby Keita 89')
+Sun Sep 11
+  15:30  SV Werder Bremen         v FC Augsburg                1-2 (1-0)  @ Weser-Stadion, Bremen,  Att: 39430
+            (1-0  Aron Jóhannsson 45+2' (p)
+             1-1  Jeffrey Gouweleeuw 52'
+             1-2  Konstantinos Stafylidis 73')
+  17:30  1. FSV Mainz 05          v TSG Hoffenheim             4-4 (4-1)  @ Opel-Arena, Mainz,  Att: 27408
+            (1-0  Pablo De Blasis 3'
+             2-0  Pablo De Blasis 23'
+             3-0  Jhon Córdoba 27'
+             3-1  Sandro Wagner 39'
+             4-1  Levin Öztunali 43'
+             4-2  Mark Uth 71'
+             4-3  Mark Uth 72'
+             4-4  Adam Szalai 84')
+
+▪ 3. Spieltag
+Fri Sep 16
+  20:30  1. FC Köln               v SC Freiburg                3-0 (3-0)  @ Rheinenergie Stadion, Köln,  Att: 46000
+            (1-0  Anthony Modeste 29'
+             2-0  Leonardo Bittencourt 31'
+             3-0  Anthony Modeste 43')
+Sat Sep 17
+  15:30  FC Bayern München        v FC Ingolstadt 04           3-1 (1-1)  @ Allianz Arena, München,  Att: 75000
+            (0-1  Dario Lezcano 8'
+             1-1  Robert Lewandowski 12'
+             2-1  Xabi Alonso 51'
+             3-1  Rafinha 84')
+         Borussia Dortmund        v SV Darmstadt 98            6-0 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (1-0  Gonzalo Castro 7'
+             2-0  Adrian Ramos 48'
+             3-0  Christian Pulisic 54'
+             4-0  Gonzalo Castro 78'
+             5-0  Sebastian Rode 84'
+             6-0  Emre Mor 88')
+         Hamburger SV             v RB Leipzig                 0-4 (0-0)  @ Volksparkstadion, Hamburg,  Att: 52998
+            (0-0  N.N.
+             0-1  Emil Forsberg 66'
+             0-2  Willi Orban 72'
+             0-3  Timo Werner 77'
+             0-4  Davie Selke 90+0')
+         TSG Hoffenheim           v VfL Wolfsburg              0-0 (0-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 23295
+         Eintracht Frankfurt      v Bayer 04 Leverkusen        2-1 (0-0)  @ Commerzbank-Arena, Frankfurt,  Att: 43000
+            (1-0  Alexander Meier 53'
+             1-1  Javier Hernández 60'
+             2-1  Marco Fabian 79')
+  18:30  Borussia Mönchengladbach v SV Werder Bremen           4-1 (4-0)  @ Borussia Park, Mönchengladbach,  Att: 54014
+            (1-0  Thorgan Hazard 11'
+             2-0  Thorgan Hazard 17'
+             3-0  Rafael Caetano de Araujo 21'
+             4-0  Rafael Caetano de Araujo 41'
+             4-1  S. Gnabry 73')
+Sun Sep 18
+  15:30  FC Augsburg              v 1. FSV Mainz 05            1-3 (0-1)  @ WWK-Arena, Augsburg,  Att: 26115
+            (0-1  Jhon Córdoba 7'
+             1-1  Konstantinos Stafylidis 73'
+             1-2  Yunus Malli 75'
+             1-3  Yoshinori Muto 81')
+  17:30  Hertha BSC               v FC Schalke 04              2-0 (0-0)  @ Olympiastadion, Berlin,  Att: 49251
+            (1-0  Mitchell Weiser 64'
+             2-0  Valentin Stocker 74')
+
+▪ 4. Spieltag
+Tue Sep 20
+  20:00  VfL Wolfsburg            v Borussia Dortmund          1-5 (0-2)
+            (0-1  R. Guerreiro 4'
+             0-2  Pierre-Emerick Aubameyang 16'
+             1-2  Daniel Didavi 53'
+             1-3  Ousmane Dembélé 58'
+             1-4  Pierre-Emerick Aubameyang 62'
+             1-5  Lukasz Piszczek 73')
+         FC Ingolstadt 04         v Eintracht Frankfurt        0-2 (0-1)
+            (0-1  David Abraham 45+0'
+             0-2  Bastian Oczipka 50')
+         SV Darmstadt 98          v TSG Hoffenheim             1-1 (0-0)
+            (0-1  A. Kramaric 45'
+             1-1  Denys Oliinyk 90+0')
+         SC Freiburg              v Hamburger SV               1-0 (0-0)
+            (1-0  Nils Petersen 69')
+Wed Sep 21
+  20:00  FC Bayern München        v Hertha BSC                 3-0 (1-0)  @ München
+            (1-0  Frank Ribery 16'
+             2-0  Thiago 68'
+             3-0  Arjen Robben 72')
+         Bayer 04 Leverkusen      v FC Augsburg                0-0 (0-0)  @ Leverkusen
+         FC Schalke 04            v 1. FC Köln                 1-3 (1-1)
+            (1-0  Klaas-Jan Huntelaar 36'
+             1-1  Yuya Osako 38'
+             1-2  Anthony Modeste 77'
+             1-3  Simon Zoller 83')
+         SV Werder Bremen         v 1. FSV Mainz 05            1-2 (1-0)
+            (1-0  Izet Hajrovic 12'
+             1-1  Yunus Malli 87'
+             1-2  Pablo De Blasis 90+2')
+         RB Leipzig               v Borussia Mönchengladbach   1-1 (1-0)
+            (1-0  Timo Werner 6'
+             1-1  Fabian Johnson 84')
+
+▪ 5. Spieltag
+Fri Sep 23
+  20:30  Borussia Dortmund        v SC Freiburg                3-1 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 80800
+            (1-0  Pierre-Emerick Aubameyang 45'
+             2-0  Lukasz Piszczek 53'
+             2-1  Maximilian Philipp 60'
+             3-1  R. Guerreiro 90+0')
+Sat Sep 24
+  15:30  Borussia Mönchengladbach v FC Ingolstadt 04           2-0 (1-0)  @ Borussia-Park, Mönchengladbach,  Att: 50112
+            (1-0  Lars Stindl 42'
+             2-0  Oscar Wendt 76')
+         1. FSV Mainz 05          v Bayer 04 Leverkusen        2-3 (2-1)  @ Opel-Arena, Mainz,  Att: 25274
+            (1-0  Yunus Malli 31'
+             1-1  Chicharito 32'
+             2-1  Stefan Bell 36'
+             2-2  Chicharito 67'
+             2-3  Chicharito 90+2')
+         Hamburger SV             v FC Bayern München          0-1 (0-0)  @ Volksparkstadion, Hamburg,  Att: 57000
+            (0-1  J. Kimmich 88')
+         FC Augsburg              v SV Darmstadt 98            1-0 (0-0)  @ WWK-Arena, Augsburg,  Att: 28113
+            (1-0  Finnbogason 46')
+         Eintracht Frankfurt      v Hertha BSC                 3-3 (2-1)  @ Commerzbank-Arena, Frankfurt,  Att: 45000
+            (0-1  Vedad Ibisevic 19' (p)
+             1-1  Marco Fabian 39'
+             2-1  Alexander Meier 45'
+             2-2  Vedad Ibisevic 58'
+             2-3  Alexander Esswein 65'
+             3-3  Michael Hector 90+2')
+  18:30  SV Werder Bremen         v VfL Wolfsburg              2-1 (0-0)  @ Weser-Stadion, Bremen,  Att: 40153
+            (0-1  Robert Bauer 69' (og)
+             1-1  Lennart Thy 86'
+             2-1  Gebre Selassie 90+0')
+Sun Sep 25
+  15:30  TSG Hoffenheim           v FC Schalke 04              2-1 (2-1)  @ Sinsheim
+            (0-1  Maxim Choupo-Moting 5'
+             1-1  A. Kramaric 17'
+             2-1  Lukas Rupp 41')
+  17:30  1. FC Köln               v RB Leipzig                 1-1 (1-1)  @ Rheinenergie Stadion, Köln
+            (0-1  Oliver Burke 5'
+             1-1  Yuya Osako 25')
+
+▪ 6. Spieltag
+Fri Sep 30
+  20:30  RB Leipzig               v FC Augsburg                2-1 (1-1)  @ Red Bull Arena, Leipzig,  Att: 36721
+            (1-0  Emil Forsberg 11'
+             1-1  Dong-Won Ji 14'
+             2-1  Yussuf Poulsen 52')
+Sat Oct 1
+  15:30  FC Bayern München        v 1. FC Köln                 1-1 (1-0)  @ Allianz Arena, München,  Att: 75000
+            (1-0  J. Kimmich 40'
+             1-1  Anthony Modeste 63')
+         Hertha BSC               v Hamburger SV               2-0 (1-0)  @ Olympiastadion, Berlin,  Att: 57656
+            (1-0  Vedad Ibisevic 29'
+             2-0  Vedad Ibisevic 70' (p))
+         FC Ingolstadt 04         v TSG Hoffenheim             1-2 (0-2)  @ Audi-Sportpark, Ingolstadt,  Att: 13844
+            (0-1  Sandro Wagner 11'
+             0-2  Kerem Demirbay 35'
+             1-2  Lukas Hinterseer 90+5' (p))
+         SV Darmstadt 98          v SV Werder Bremen           2-2 (1-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17000
+            (1-0  Antonio Colak 19' (p)
+             1-1  Lamine Sane 51'
+             1-2  S. Gnabry 67'
+             2-2  Antonio Colak 73')
+         SC Freiburg              v Eintracht Frankfurt        1-0 (1-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  V. Grifo 4')
+  18:30  Bayer 04 Leverkusen      v Borussia Dortmund          2-0 (1-0)  @ BayArena, Leverkusen,  Att: 30210
+            (1-0  Admir Mehmedi 10'
+             2-0  Chicharito 79')
+Sun Oct 2
+  15:30  VfL Wolfsburg            v 1. FSV Mainz 05            0-0 (0-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 25876
+  17:30  FC Schalke 04            v Borussia Mönchengladbach   4-0 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 62271
+            (1-0  Maxim Choupo-Moting 52' (p)
+             2-0  Breel Embolo 56'
+             3-0  Leon Goretzka 58'
+             4-0  Breel Embolo 83')
+
+▪ 7. Spieltag
+Fri Oct 14
+  20:30  Borussia Dortmund        v Hertha BSC                 1-1 (0-0)  @ Signal-Iduna-Park, Dortmund,  Att: 80800
+            (0-1  Valentin Stocker 51'
+             1-1  Pierre-Emerick Aubameyang 80')
+Sat Oct 15
+  15:30  Borussia Mönchengladbach v Hamburger SV               0-0 (0-0)  @ Borussia-Park, Mönchengladbach,  Att: 53636
+         1. FC Köln               v FC Ingolstadt 04           2-1 (2-0)  @ Rhein-Energie-Stadion, Köln,  Att: 49200
+            (1-0  Anthony Modeste 28'
+             2-0  Anthony Modeste 38' (p)
+             2-1  Lukas Hinterseer 90' (p))
+         FC Augsburg              v FC Schalke 04              1-1 (0-0)  @ WWK-Arena, Augsburg,  Att: 30660
+            (0-1  Natil Bentaleb 65'
+             1-1  Daniel Baier 77')
+         TSG Hoffenheim           v SC Freiburg                2-1 (1-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 28540
+            (1-0  Sandro Wagner 34'
+             1-1  Florian Niederlechner 77'
+             2-1  A. Kramaric 81' (og) (p))
+         Eintracht Frankfurt      v FC Bayern München          2-2 (1-1)  @ Commerzbank-Arena, Frankfurt,  Att: 49500
+            (0-1  Arjen Robben 10'
+             1-1  Szabolcs Huszti 43'
+             1-2  J. Kimmich 62'
+             2-2  Marco Fabian 78')
+  18:30  SV Werder Bremen         v Bayer 04 Leverkusen        2-1 (1-1)  @ Weser-Stadion, Bremen,  Att: 41000
+            (1-0  Zlatko Junuzovic 13'
+             1-1  Hakan Calhanoglu 27'
+             2-1  Ousman Manneh 59')
+Sun Oct 16
+  15:30  1. FSV Mainz 05          v SV Darmstadt 98            2-1 (1-0)  @ Opel-Arena, Mainz,  Att: 29987
+            (1-0  Pablo De Blasis 5'
+             2-0  Yunus Malli 56' (p)
+             2-1  Jerome Gondorf 92' (p))
+  17:30  VfL Wolfsburg            v RB Leipzig                 0-1 (0-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 30000
+            (0-1  Emil Forsberg 70')
+
+▪ 8. Spieltag
+Fri Oct 21
+  20:30  Hamburger SV             v Eintracht Frankfurt        0-3 (0-1)  @ Volksparkstadion, Hamburg,  Att: 52258
+            (0-1  Lewis Holtby 35' (og)
+             0-2  Shani Tanashaj 60'
+             0-3  Haris Seferovic 69')
+Sat Oct 22
+  15:30  Bayer 04 Leverkusen      v TSG Hoffenheim             0-3 (0-1)  @ BayArena, Leverkusen,  Att: 28000
+            (0-1  Kerem Demirbay 15'
+             0-2  Sandro Wagner 49'
+             0-3  Steven Zuber 60')
+         Hertha BSC               v 1. FC Köln                 2-1 (1-0)  @ Olympiastadion, Berlin,  Att: 60000
+            (1-0  Vedad Ibisevic 13'
+             1-1  Anthony Modeste 65'
+             2-1  Niklas Stark 74')
+         FC Ingolstadt 04         v Borussia Dortmund          3-3 (2-0)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (1-0  Almog Cohen 6'
+             2-0  Dario Lezcano 24'
+             2-1  Pierre-Emerick Aubameyang 59'
+             3-1  Dario Lezcano 60'
+             3-2  Adrian Ramos 69'
+             3-3  Christian Pulisic 91')
+         SV Darmstadt 98          v VfL Wolfsburg              3-1 (1-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 16000
+            (1-0  Änis Ben-Hatira 25'
+             1-1  Mario Gomez 60'
+             2-1  László Kleinheisler 68'
+             3-1  Sandro Sirigu 76')
+         SC Freiburg              v FC Augsburg                2-1 (0-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Maximilian Philipp 66'
+             2-0  Nils Petersen 78'
+             2-1  Halil Altintop 84')
+  18:30  FC Bayern München        v Borussia Mönchengladbach   2-0 (2-0)  @ Allianz Arena, München,  Att: 75000
+            (1-0  Arturo Vidal 16'
+             2-0  Douglas Costa 31')
+Sun Oct 23
+  15:30  RB Leipzig               v SV Werder Bremen           3-1 (1-0)  @ Red Bull Arena, Leipzig,  Att: 42558
+            (1-0  Naby Keita 42'
+             2-0  Naby Keita 75'
+             2-1  S. Gnabry 76'
+             3-1  Davie Selke 90+0')
+  17:30  FC Schalke 04            v 1. FSV Mainz 05            3-0 (1-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 59357
+            (1-0  Nabil Bentaleb 23'
+             2-0  Max Meyer 48'
+             3-0  Nabil Bentaleb 62')
+
+▪ 9. Spieltag
+Fri Oct 28
+  20:30  Borussia Mönchengladbach v Eintracht Frankfurt        0-0 (0-0)
+Sat Oct 29
+  15:30  1. FSV Mainz 05          v FC Ingolstadt 04           2-0 (0-0)
+            (1-0  Yunus Malli 51' (p)
+             2-0  Levin Öztunali 85')
+         VfL Wolfsburg            v Bayer 04 Leverkusen        1-2 (1-0)
+            (1-0  Maximilian Arnold 37'
+             1-1  Admir Mehmedi 79'
+             1-2  Tin Jedvaj 83')
+         FC Augsburg              v FC Bayern München          1-3 (0-2)
+            (0-1  Robert Lewandowski 19'
+             0-2  Arjen Robben 21'
+             0-3  Robert Lewandowski 48'
+             1-3  Ja-Cheol Koo 67')
+         SV Werder Bremen         v SC Freiburg                1-3 (0-2)
+            (0-1  M.Phillipp 29'
+             0-2  V. Grifo 39' (p)
+             1-2  Santiago Garcia 67'
+             1-3  Amir Abrashi 75')
+         SV Darmstadt 98          v RB Leipzig                 0-2 (0-0)
+            (0-1  Marcel Sabitzer 57'
+             0-2  Marcel Sabitzer 82')
+  18:30  Borussia Dortmund        v FC Schalke 04              0-0 (0-0)  @ Signal-Iduna-Park, Dortmund,  Att: 80179
+Sun Oct 30
+  15:30  TSG Hoffenheim           v Hertha BSC                 1-0 (1-0)
+            (1-0  N. Süle 31')
+  17:30  1. FC Köln               v Hamburger SV               3-0 (0-0)
+            (1-0  Anthony Modeste 61'
+             2-0  Anthony Modeste 82'
+             3-0  Anthony Modeste 86')
+
+▪ 10. Spieltag
+Fri Nov 4
+  20:30  Hertha BSC               v Borussia Mönchengladbach   3-0 (2-0)  @ Olympiastadion, Berlin,  Att: 51934
+            (1-0  Salomon Kalou 18'
+             2-0  Salomon Kalou 33'
+             3-0  Salomon Kalou 84')
+Sat Nov 5
+  15:30  FC Bayern München        v TSG Hoffenheim             1-1 (1-1)  @ Allianz Arena, München,  Att: 75000
+            (0-1  Kerem Demirbay 16'
+             1-1  Steven Zuber 34' (og))
+         Bayer 04 Leverkusen      v SV Darmstadt 98            3-2 (1-0)  @ BayArena, Leverkusen,  Att: 28941
+            (1-0  Hakan Calhanoglu 32'
+             1-1  Antonio Colak 47'
+             2-1  Julian Brandt 56'
+             3-1  Aranguiz 69'
+             3-2  Mario Vrancic 85')
+         Hamburger SV             v Borussia Dortmund          2-5 (0-3)  @ Volksparkstadion, Hamburg,  Att: 57000
+            (0-1  Pierre-Emerick Aubameyang 4'
+             0-2  Pierre-Emerick Aubameyang 23'
+             0-3  Pierre-Emerick Aubameyang 27'
+             0-4  Pierre-Emerick Aubameyang 48'
+             1-4  Nicolai Müller 55'
+             1-5  Ousmane Dembélé 76'
+             2-5  Nicolai Müller 81')
+         FC Ingolstadt 04         v FC Augsburg                0-2 (0-0)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (0-1  Raúl Bobadilla 86'
+             0-2  Halil Altintop 90')
+         SC Freiburg              v VfL Wolfsburg              0-3 (0-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 23500
+            (0-1  Mario Gomez 41'
+             0-2  Mario Gomez 53'
+             0-3  Ricardo Rodriguez 86' (p))
+  18:30  Eintracht Frankfurt      v 1. FC Köln                 1-0 (1-0)  @ Commerzbank-Arena, Frankfurt,  Att: 51500
+            (1-0  Mijat Gacinovic 5')
+Sun Nov 6
+  15:30  RB Leipzig               v 1. FSV Mainz 05            3-1 (3-0)
+            (1-0  Timo Werner 3'
+             2-0  Emil Forsberg 21'
+             3-0  Timo Werner 44'
+             3-1  Stefan Bell 74')
+  17:30  FC Schalke 04            v SV Werder Bremen           3-1 (2-1)
+            (1-0  Allesandro Schöpf 35'
+             2-0  Nabil Bentaleb 38'
+             2-1  S. Gnabry 42' (p)
+             3-1  Allesandro Schöpf 63')
+
+▪ 11. Spieltag
+Fri Nov 18
+  20:30  Bayer 04 Leverkusen      v RB Leipzig                 2-3 (2-1)  @ BayArena, Leverkusen,  Att: 27752
+            (1-0  Kampl 1'
+             1-1  Julian Baumgartlinger 4' (og)
+             2-1  Julian Brandt 45+0'
+             2-2  Emil Forsberg 66'
+             2-3  Willi Orban 80')
+Sat Nov 19
+  15:30  Borussia Mönchengladbach v 1. FC Köln                 1-2 (1-0)  @ Borussia-Park, Mönchengladbach,  Att: 53757
+            (1-0  Lars Stindl 32'
+             1-1  Anthony Modeste 59'
+             1-2  Marcel Risse 90+0')
+         1. FSV Mainz 05          v SC Freiburg                4-2 (2-0)  @ Opel-Arena, Mainz,  Att: 26573
+            (1-0  Niko Bungert 15'
+             2-0  Yunus Malli 20' (p)
+             2-1  V. Grifo 67'
+             3-1  Stefan Bell 82'
+             3-2  Nils Petersen 85'
+             4-2  Karim Onisiwo 90+0')
+         VfL Wolfsburg            v FC Schalke 04              0-1 (0-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 30000
+            (0-1  Leon Goretzka 82')
+         FC Augsburg              v Hertha BSC                 0-0 (0-0)  @ WWK-Arena, Augsburg,  Att: 27007
+         SV Darmstadt 98          v FC Ingolstadt 04           0-1 (0-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 15000
+            (0-1  Moritz Hartmann 68')
+  18:30  Borussia Dortmund        v FC Bayern München          1-0 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (1-0  Pierre-Emerick Aubameyang 11')
+Sun Nov 20
+  15:30  TSG Hoffenheim           v Hamburger SV               2-2 (1-1)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 29512
+            (0-1  Filip Kostic 29'
+             1-1  Sandro Wagner 45'
+             2-1  Steven Zuber 49'
+             2-2  Nicolai Müller 61')
+  17:30  SV Werder Bremen         v Eintracht Frankfurt        1-2 (1-0)  @ Weser-Stadion, Bremen,  Att: 39261
+            (1-0  Florian Grillitsch 38'
+             1-1  Alexander Meier 52'
+             1-2  Aymen Barkok 90')
+
+▪ 12. Spieltag
+Fri Nov 25
+  20:30  SC Freiburg              v RB Leipzig                 1-4 (1-3)
+            (0-1  Naby Keita 2'
+             1-1  Florian Niederlechner 15'
+             1-2  Timo Werner 20'
+             1-3  Timo Werner 35'
+             1-4  Marcel Sabitzer 79')
+Sat Nov 26
+  15:30  Borussia Mönchengladbach v TSG Hoffenheim             1-1 (1-0)
+            (1-0  Mahmoud Dahoud 25'
+             1-1  Nadiem Amiri 53')
+         1. FC Köln               v FC Augsburg                0-0 (0-0)
+         Hamburger SV             v SV Werder Bremen           2-2 (2-2)
+            (1-0  Michael Gregoritsch 3'
+             1-1  Bartels 14'
+             2-1  Michael Gregoritsch 28'
+             2-2  S. Gnabry 45')
+         FC Ingolstadt 04         v VfL Wolfsburg              1-1 (1-0)
+            (1-0  Anthony Jung 31'
+             1-1  Daniel Caligiuri 78')
+         Eintracht Frankfurt      v Borussia Dortmund          2-1 (0-0)
+            (1-0  Szabolcs Huszti 46'
+             1-1  Pierre-Emerick Aubameyang 77'
+             2-1  Haris Seferovic 79')
+  18:30  FC Bayern München        v Bayer 04 Leverkusen        2-1 (1-1)
+            (1-0  Thiago 30'
+             1-1  Hakan Calhanoglu 35'
+             2-1  Mats Hummels 56')
+Sun Nov 27
+  15:30  FC Schalke 04            v SV Darmstadt 98            3-1 (1-1)
+            (0-1  Heller 6'
+             1-1  Kolasinac 26'
+             2-1  Maxim Choupo-Moting 61'
+             3-1  Allesandro Schöpf 90')
+  17:30  Hertha BSC               v 1. FSV Mainz 05            2-1 (1-1)
+            (0-1  Seydel 25'
+             1-1  Vedad Ibisevic 36'
+             2-1  Vedad Ibisevic 74')
+
+▪ 13. Spieltag
+Fri Dec 2
+  20:30  1. FSV Mainz 05          v FC Bayern München          1-3 (1-2)  @ Opel-Arena, Mainz,  Att: 34000
+            (1-0  Jhon Córdoba 4'
+             1-1  Robert Lewandowski 8'
+             1-2  Arjen Robben 21'
+             1-3  Robert Lewandowski 90+2')
+Sat Dec 3
+  15:30  Borussia Dortmund        v Borussia Mönchengladbach   4-1 (2-1)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (0-1  Raffael 6'
+             1-1  Pierre-Emerick Aubameyang 7'
+             2-1  Lukasz Piszczek 15'
+             3-1  Ousmane Dembélé 64'
+             4-1  Pierre-Emerick Aubameyang 68')
+         Bayer 04 Leverkusen      v SC Freiburg                1-1 (0-1)  @ BayArena, Leverkusen,  Att: 27111
+            (0-1  Haberer
+             1-1  Hakan Calhanoglu)
+         VfL Wolfsburg            v Hertha BSC                 2-3 (2-1)  @ Volkswagen-Arena, Wolfsburg,  Att: 25317
+            (1-0  Aubameyang 12'
+             1-1  Plattenhardt 16'
+             2-1  N.N. 18'
+             2-2  Alexander Esswein 69'
+             2-3  Salomon Kalou 91' (p))
+         SV Werder Bremen         v FC Ingolstadt 04           2-1 (1-0)  @ Weser-Stadion, Bremen,  Att: 38438
+            (1-0  Max Kruse
+             1-1  Sutter
+             2-1  Bartels)
+         TSG Hoffenheim           v 1. FC Köln                 4-0 (2-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 29740
+            (1-0  Sandro Wagner 8'
+             2-0  Toljan 39'
+             3-0  Sandro Wagner 67'
+             4-0  Uth 89')
+  18:30  RB Leipzig               v FC Schalke 04              2-1 (1-1)  @ Red Bull Arena, Leibzig,  Att: 42558
+            (1-0  Timo Werner 2' (p)
+             1-1  Kolasinac 32'
+             2-1  Kolasinac 47' (og))
+Sun Dec 4
+  15:30  SV Darmstadt 98          v Hamburger SV               0-2 (0-1)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (0-1  Michael Gregoritsch 30'
+             0-2  N.N. 90')
+  17:30  FC Augsburg              v Eintracht Frankfurt        1-1 (1-1)  @ WWK Arena, Augsburg,  Att: 26549
+            (0-1  Hrgota 11'
+             1-1  Dong-Won Ji 34')
+
+▪ 14. Spieltag
+Fri Dec 9
+  20:30  Eintracht Frankfurt      v TSG Hoffenheim             0-0 (0-0)  @ Commerzbank-Arena, Frankfurt,  Att: 47000
+Sat Dec 10
+  15:30  FC Bayern München        v VfL Wolfsburg              5-0 (2-0)  @ Allianz-Arena, München,  Att: 75000
+            (1-0  Arjen Robben 18'
+             2-0  Robert Lewandowski 22'
+             3-0  Robert Lewandowski 58'
+             4-0  Thomas Müller 76'
+             5-0  Douglas Costa 86')
+         1. FC Köln               v Borussia Dortmund          1-1 (1-0)  @ Rhein-Energie-Stadion, Köln,  Att: 50000
+            (1-0  Artjoms Rudnevs 28'
+             1-1  Marco Reus 90')
+         Hamburger SV             v FC Augsburg                1-0 (0-0)  @ Volksparkstadion, Hamburg,  Att: 45793
+            (1-0  Filip Kostic 68')
+         FC Ingolstadt 04         v RB Leipzig                 1-0 (1-0)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (1-0  Roger 12')
+         SC Freiburg              v SV Darmstadt 98            1-0 (0-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Nils Petersen 86' (p))
+  18:30  Hertha BSC               v SV Werder Bremen           0-1 (0-1)  @ Olympiastadion, Berlin,  Att: 51337
+            (0-1  Max Kruse 42')
+Sun Dec 11
+  15:30  Borussia Mönchengladbach v 1. FSV Mainz 05            1-0 (0-0)  @ Borussia-Park, Mönchengladbach,  Att: 48037
+            (1-0  Christensen 76')
+  17:30  FC Schalke 04            v Bayer 04 Leverkusen        0-1 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 60821
+            (0-1  Kießling 89')
+
+▪ 15. Spieltag
+Fri Dec 16
+  20:30  TSG Hoffenheim           v Borussia Dortmund          2-2 (2-1)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 30150
+            (1-0  Mark Uth 3'
+             1-1  Mario Götze 12'
+             2-1  Wagner 21'
+             2-2  Aubameyang 48')
+Sat Dec 17
+  15:30  FC Schalke 04            v SC Freiburg                1-1 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 50000
+            (0-1  Florian Niederlechner 65'
+             1-1  N.N. 74')
+         1. FSV Mainz 05          v Hamburger SV               3-1 (1-1)  @ Opel-Arena, Mainz,  Att: 30179
+            (0-1  Bobby Wood 21'
+             1-1  Latza 36'
+             2-1  Latza 57'
+             3-1  Latza 67')
+         FC Augsburg              v Borussia Mönchengladbach   1-0 (0-0)  @ WWK-Arena, Augsburg,  Att: 28000
+            (1-0  Hinteregger 75')
+         SV Werder Bremen         v 1. FC Köln                 1-1 (1-1)  @ Weser-Stadion, Bremen,  Att: 40000
+            (0-1  Artjoms Rudnevs 30'
+             1-1  S. Gnabry 42')
+         RB Leipzig               v Hertha BSC                 2-0 (1-0)  @ Red Bull Arena, Leipzig,  Att: 42558
+            (1-0  Timo Werner 42'
+             2-0  Willi Orban 62')
+  18:30  VfL Wolfsburg            v Eintracht Frankfurt        1-0 (1-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 25000
+            (1-0  Bruma 33')
+Sun Dec 18
+  15:30  SV Darmstadt 98          v FC Bayern München          0-1 (0-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (0-0  N.N.
+             0-1  Costa 71')
+  17:30  Bayer 04 Leverkusen      v FC Ingolstadt 04           1-2 (0-1)  @ BayArena, Leverkusen,  Att: 25075
+            (0-1  Alfredo Morales 26'
+             1-1  Admir Mehmedi 63'
+             1-2  Almog Cohen 74')
+
+▪ 16. Spieltag
+Tue Dec 20
+  20:00  Borussia Dortmund        v FC Augsburg                1-1 (0-1)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (0-1  Ji 34'
+             1-1  Ousmane Dembélé 47')
+         Borussia Mönchengladbach v VfL Wolfsburg              1-2 (0-1)  @ Borussia-Park, Mönchengladbach,  Att: 47067
+            (0-1  Daniel Caligiuri 3'
+             1-1  Thorgan Hazard 52'
+             1-2  Mario Gomez 57')
+         Hamburger SV             v FC Schalke 04              2-1 (0-0)  @ Volksparkstadion, Hamburg,  Att: 48789
+            (1-0  Nicolai Müller 60'
+             2-0  Wood 82'
+             2-1  N.N. 89')
+         Eintracht Frankfurt      v 1. FSV Mainz 05            3-0 (1-0)  @ Commerzbank-Arena, Frankfurt,  Att: 48500
+            (1-0  Hrgota 18'
+             2-0  Barkok 75'
+             3-0  Hrgota 85')
+Wed Dec 21
+  20:00  FC Bayern München        v RB Leipzig                 3-0 (3-0)  @ Allianz-Arena, München,  Att: 75000
+            (1-0  Thiago 17'
+             2-0  Xabi Alonso 25'
+             3-0  Robert Lewandowski 44' (p))
+         Hertha BSC               v SV Darmstadt 98            2-0 (0-0)  @ Olympiastadion, Berlin,  Att: 31912
+            (1-0  Plattenhardt 53'
+             2-0  Kalou 66')
+         1. FC Köln               v Bayer 04 Leverkusen        1-1 (1-1)  @ Rhein-Energie-Stadion, Köln,  Att: 50000
+            (1-0  Anthony Modeste 21'
+             1-1  Wendell 44')
+         FC Ingolstadt 04         v SC Freiburg                1-2 (0-2)  @ Audi-Sportpark, Ingolstadt,  Att: 13904
+            (0-1  Florian Niederlechner 34' (p)
+             0-2  Florian Niederlechner 41'
+             1-2  Suttner Markus 53')
+         TSG Hoffenheim           v SV Werder Bremen           1-1 (1-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 29076
+            (1-0  Sandro Wagner 26'
+             1-1  S. Gnabry 87')
+
+▪ 17. Spieltag
+Fri Jan 20 2017
+  20:30  SC Freiburg              v FC Bayern München          1-2 (1-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Haberer 4'
+             1-1  Robert Lewandowski 35'
+             1-2  Robert Lewandowski 90+1')
+Sat Jan 21
+  15:30  FC Schalke 04            v FC Ingolstadt 04           1-0 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 58004
+            (1-0  Guido Burgstaller 90+2')
+         VfL Wolfsburg            v Hamburger SV               1-0 (0-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 30000
+            (1-0  Gomez 85')
+         FC Augsburg              v TSG Hoffenheim             0-2 (0-0)  @ WWK-Arena, Augsburg,  Att: 26000
+            (0-1  Sandro Wagner 47'
+             0-2  A. Kramaric 64')
+         SV Werder Bremen         v Borussia Dortmund          1-2 (0-1)  @ Weser-Stadion, Bremen,  Att: 42100
+            (0-1  Schürrle 5'
+             1-1  Bartels 59'
+             1-2  Piszczek 71')
+         SV Darmstadt 98          v Borussia Mönchengladbach   0-0 (0-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+  18:30  RB Leipzig               v Eintracht Frankfurt        3-0 (2-0)
+            (1-0  Compper 6'
+             2-0  Timo Werner 45'
+             3-0  Halstenberg 67' (og))
+Sun Jan 22
+  15:30  Bayer 04 Leverkusen      v Hertha BSC                 3-1 (2-1)
+            (1-0  Toprak 12'
+             2-0  Hakan Calhanoglu 36' (p)
+             2-1  Valentin Stocker 45'
+             3-1  Hakan Calhanoglu 89')
+  17:30  1. FSV Mainz 05          v 1. FC Köln                 0-0 (0-0)
+
+▪ 18. Spieltag
+Fri Jan 27
+  20:30  FC Schalke 04            v Eintracht Frankfurt        0-1 (0-1)  @ Veltins-Arena, Gelsenkirchen,  Att: 60885
+            (0-1  Alexander Meier 33')
+Sat Jan 28
+  15:30  SV Werder Bremen         v FC Bayern München          1-2 (0-2)  @ Weser-Stadion, Bremen,  Att: 42100
+            (0-1  Arjen Robben 31'
+             0-2  David Alaba 45+0'
+             1-2  Kruse 43')
+         SV Darmstadt 98          v 1. FC Köln                 1-6 (0-3)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (0-1  Sulu 32' (og)
+             0-2  Osako 37'
+             0-3  Modeste 42'
+             1-3  Sidney Sam 66' (p)
+             1-4  Osako 72'
+             1-5  Jojic 85'
+             1-6  Rudnevs 89')
+         FC Ingolstadt 04         v Hamburger SV               3-1 (2-0)  @ Audi-Sportpark, Ingolstadt,  Att: 14549
+            (1-0  Pascal Groß 14'
+             2-0  Suttner Markus 23'
+             3-0  Almog Cohen 47' (p)
+             3-1  Sakai 63')
+         VfL Wolfsburg            v FC Augsburg                1-2 (1-1)  @ Volkswagen-Arena, Wolfsburg,  Att: 24811
+            (1-0  Mario Gomez 5'
+             1-1  Halil Altintop 25'
+             1-2  N.N. 69')
+         RB Leipzig               v TSG Hoffenheim             2-1 (1-1)  @ Red Bull Arena, Leipzig,  Att: 39633
+            (0-1  Nadiem Amiri 18'
+             1-1  Timo Werner 38'
+             2-1  Marcel Sabitzer 77')
+  18:30  Bayer 04 Leverkusen      v Borussia Mönchengladbach   2-3 (2-0)  @ BayArena, Leverkusen,  Att: 28869
+            (1-0  Jonathan Tah 32'
+             2-0  Chicharito 34'
+             2-1  Lars Stindl 57'
+             2-2  Lars Stindl 58'
+             2-3  Raffael Korte 71')
+Sun Jan 29
+  15:30  SC Freiburg              v Hertha BSC                 2-1 (1-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 23800
+            (1-0  Haberer 39'
+             2-0  N. Petersen 86'
+             2-1  Julian Schieber 86')
+  17:30  1. FSV Mainz 05          v Borussia Dortmund          1-1 (0-1)
+            (0-0  N.N.
+             0-1  Marco Reus
+             1-1  Latza)
+
+▪ 19. Spieltag
+Fri Feb 3
+  20:30  Hamburger SV             v Bayer 04 Leverkusen        1-0 (0-0)  @ Volksparkstadion, Hamburg,  Att: 45653
+            (0-0  Papadopoulos 76'
+             1-0  K. Papadopoulos 76')
+Sat Feb 4
+  15:30  Borussia Mönchengladbach v SC Freiburg                3-0 (0-0)  @ Borussia-Park, Mönchengladbach,  Att: 47194
+            (0-0  N.N.
+             1-0  Stindl 73'
+             2-0  Raffael 78'
+             3-0  Herrmann 90+2')
+         FC Bayern München        v FC Schalke 04              1-1 (1-1)  @ Allianz-Arena, München,  Att: 75000
+            (1-0  Robert Lewandowski 9'
+             1-1  Naldo 13')
+         TSG Hoffenheim           v 1. FSV Mainz 05            4-0 (1-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 26000
+            (0-0  N.N.
+             1-0  Uth 6'
+             2-0  Terrazzino 81'
+             3-0  Adam Szalai 86'
+             4-0  Adam Szalai 91')
+         1. FC Köln               v VfL Wolfsburg              1-0 (0-0)  @ Rhein-Energie-Stadion, Köln,  Att: 48000
+            (1-0  Modeste 81' (p))
+         Hertha BSC               v FC Ingolstadt 04           1-0 (1-0)  @ Olympiastadion, Berlin,  Att: 33425
+            (1-0  Haraguchi 2')
+  18:30  Borussia Dortmund        v RB Leipzig                 1-0 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (1-0  Aubameyang 35')
+Sun Feb 5
+  15:30  FC Augsburg              v SV Werder Bremen           3-2 (1-1)  @ WWK-Arena, Augsburg,  Att: 26812
+            (0-1  Gebre Selassie 26'
+             0-2  N.N. (og)
+             1-1  J. Schmid 28'
+             1-2  Kruse 65' (p)
+             2-2  Ja-Cheol Koo 79'
+             3-2  Bobadilla 90+3')
+  17:30  Eintracht Frankfurt      v SV Darmstadt 98            2-0 (0-0)  @ Commerzbank-Arena, Frankfurt,  Att: 51000
+            (1-0  Hasebe 74' (p)
+             2-0  N.N. 83')
+
+▪ 20. Spieltag
+Fri Feb 10
+  20:30  1. FSV Mainz 05          v FC Augsburg                2-0 (1-0)  @ Opel-Arena, Mainz,  Att: 23371
+            (1-0  Öztunali 31'
+             2-0  Samperio 62')
+Sat Feb 11
+  15:30  FC Ingolstadt 04         v FC Bayern München          0-2 (0-0)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (0-1  Arturo Vidal 90'
+             0-2  Arjen Robben 90+2')
+         Bayer 04 Leverkusen      v Eintracht Frankfurt        3-0 (1-0)  @ BayArena, Leverfkusen,  Att: 28882
+            (1-0  Chicharito 5'
+             2-0  Chicharito 63'
+             3-0  Volland 78')
+         SV Darmstadt 98          v Borussia Dortmund          2-1 (1-1)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (1-0  Boyd 21'
+             1-1  R. Guerreiro 44'
+             2-1  Colak 67')
+         SV Werder Bremen         v Borussia Mönchengladbach   0-1 (0-1)  @ Weser-Stadion, Bremen,  Att: 42100
+            (0-1  Thorgan Hazard 12')
+         RB Leipzig               v Hamburger SV               0-3 (0-2)  @ Red Bull Arena, Leipzig,  Att: 42558
+            (0-1  Papadopoulos 19'
+             0-2  Wallace 24'
+             0-3  Hunt 90+2')
+  18:30  FC Schalke 04            v Hertha BSC                 2-0 (1-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 61981
+            (1-0  Guido Burgstaller 41'
+             2-0  Goretzka 61')
+Sun Feb 12
+  15:30  VfL Wolfsburg            v TSG Hoffenheim             2-1 (0-1)  @ Volkswagen-Arena, Wolfsburg,  Att: 23148
+            (0-1  Steven Zuber 29'
+             1-1  Maximilian Arnold 50'
+             2-1  Daniel Didavi 73')
+  17:30  SC Freiburg              v 1. FC Köln                 2-1 (1-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Florian Niederlechner 33'
+             1-1  Anthony Modeste 39'
+             2-1  Philipp 77')
+
+▪ 21. Spieltag
+Fri Feb 17
+  20:30  FC Augsburg              v Bayer 04 Leverkusen        1-3 (0-2)  @ WWK-Arena, Augsburg,  Att: 25010
+            (0-1  Bellarabi 23'
+             0-2  Chicharito 40'
+             1-2  Kohr 60'
+             1-3  Chicharito 65')
+Sat Feb 18
+  15:30  1. FSV Mainz 05          v SV Werder Bremen           0-2 (0-2)  @ Opel-Arena, Mainz,  Att: 27281
+            (0-1  S. Gnabry 16'
+             0-2  N.N. 23')
+         TSG Hoffenheim           v SV Darmstadt 98            2-0 (0-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 29013
+            (1-0  A. Kramaric 64'
+             2-0  A. Kramaric 90+2' (p))
+         Hertha BSC               v FC Bayern München          1-1 (1-0)  @ Olympiastadion, Berlin,  Att: 74667
+            (1-0  Ibisevic 21'
+             1-1  Robert Lewandowski 90+7')
+         Borussia Dortmund        v VfL Wolfsburg              3-0 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 56906
+            (1-0  Bruma 20' (og)
+             2-0  Piszczek 48'
+             3-0  Dembele 59')
+         Eintracht Frankfurt      v FC Ingolstadt 04           0-2 (0-1)  @ Commerzbank-Arena, Frankfurt,  Att: 46300
+            (0-1  Bregerie 26'
+             0-2  Pascal Groß 70')
+  18:30  Hamburger SV             v SC Freiburg                2-2 (1-1)  @ Volksparkstadion, Hamburg,  Att: 49405
+            (1-0  Hunt 15'
+             1-1  M.Phillipp 23'
+             2-1  Gregoritsch 57'
+             2-2  V. Grifo 71')
+Sun Feb 19
+  15:30  Borussia Mönchengladbach v RB Leipzig                 1-2 (0-1)  @ Borussia-Park, Mönchengladbach,  Att: 51000
+            (0-1  Emil Forsberg 31'
+             0-2  Timo Werner 55'
+             1-2  Jannik Vestergaard 81')
+  17:30  1. FC Köln               v FC Schalke 04              1-1 (1-1)  @ Rhein-Energie-Stadion, Köln,  Att: 50000
+            (0-1  Schöpf 2'
+             1-1  Anthony Modeste 43')
+
+▪ 22. Spieltag
+Fri Feb 24
+  20:30  VfL Wolfsburg            v SV Werder Bremen           1-2 (1-2)  @ Volkswagen-Arena, Wolfsburg,  Att: 30000
+            (0-1  S. Gnabry 10'
+             0-2  S. Gnabry 18'
+             1-2  N.N. 20')
+Sat Feb 25
+  15:30  FC Bayern München        v Hamburger SV               8-0 (3-0)  @ Allianz-Arena, München,  Att: 75000
+            (1-0  Arturo Vidal 17'
+             2-0  Robert Lewandowski 24' (p)
+             3-0  Robert Lewandowski 42'
+             4-0  Robert Lewandowski 54'
+             5-0  Alaba 56'
+             6-0  Kingsley Coman 65'
+             7-0  Kingsley Coman 69'
+             8-0  Arjen Robben 87')
+         SV Darmstadt 98          v FC Augsburg                1-2 (0-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 16200
+            (1-0  Heller 47'
+             1-1  Verhaegh 55'
+             1-2  Bobadilla 85')
+         SC Freiburg              v Borussia Dortmund          0-3 (0-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (0-1  Sokratis 13'
+             0-2  Aubameyang 55'
+             0-3  Aubameyang 70')
+         Bayer 04 Leverkusen      v 1. FSV Mainz 05            0-2 (0-2)  @ BayArena, Leverkusen,  Att: 27086
+            (0-1  Stefan Bell 3'
+             0-2  Öztunali 11')
+         RB Leipzig               v 1. FC Köln                 3-1 (2-0)  @ Red Bull Arena, Leipzig,  Att: 39335
+            (1-0  Emil Forsberg 5'
+             2-0  Maroh 34' (og)
+             2-1  Osako 53'
+             3-1  Timo Werner 65')
+  18:30  Hertha BSC               v Eintracht Frankfurt        2-0 (0-0)  @ Olympiastadion, Berlin,  Att: 43323
+            (1-0  Ibisevic 52'
+             2-0  Darida 83')
+Sun Feb 26
+  15:30  FC Ingolstadt 04         v Borussia Mönchengladbach   0-2 (0-0)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (0-0  N.N.
+             0-1  Stindl 61'
+             0-2  Andre Hahn 91')
+  17:30  FC Schalke 04            v TSG Hoffenheim             1-1 (1-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 58839
+            (1-0  Allesandro Schöpf 6'
+             1-1  Rudy 79')
+
+▪ 23. Spieltag
+Fri Mar 3
+  20:30  FC Augsburg              v RB Leipzig                 2-2 (1-1)
+            (1-0  N.N. 19'
+             1-1  Timo Werner 25'
+             1-2  Compper 52'
+             2-2  Hinteregger 60')
+Sat Mar 4
+  15:30  Borussia Dortmund        v Bayer 04 Leverkusen        6-2 (2-0)
+            (1-0  Dembele 6'
+             2-0  Aubameyang 27'
+             2-1  Volland 48'
+             3-1  Aubameyang 70'
+             3-2  Wendell 74'
+             4-2  Pulisic 77'
+             5-2  Schürrle 85' (p)
+             6-2  R. Guerreiro 90+2')
+         1. FSV Mainz 05          v VfL Wolfsburg              1-1 (1-1)
+            (0-1  Mario Gomez 20'
+             1-1  Cordoba 24')
+         TSG Hoffenheim           v FC Ingolstadt 04           5-2 (1-1)
+            (1-0  Rudy 17'
+             1-1  Cohen 38'
+             1-2  N. Süle 60' (og)
+             2-2  Szalai 62'
+             3-2  A. Kramaric 77'
+             4-2  Szalai 79'
+             5-2  Hübner 88')
+         SV Werder Bremen         v SV Darmstadt 98            2-0 (0-0)
+            (1-0  Max Kruse 75' (p)
+             2-0  Max Kruse 90+1')
+         1. FC Köln               v FC Bayern München          0-3 (0-1)
+            (0-1  Javi Martinez 25'
+             0-2  Juan Bernat 48'
+             0-3  Ribéry 89')
+  18:30  Borussia Mönchengladbach v FC Schalke 04              4-2 (1-1)
+            (1-0  Fabian Johnson 28'
+             1-1  Nabil Bentaleb 38' (p)
+             2-1  Fabian Johnson 64'
+             3-1  Oscar Wendt 67'
+             4-1  Raffael 76'
+             4-2  Leon Goretzka 83')
+Sun Mar 5
+  15:30  Eintracht Frankfurt      v SC Freiburg                1-2 (1-1)
+            (1-0  Hrgota 11'
+             1-1  Niederlechner 24'
+             1-2  Niederlechner 59')
+  17:30  Hamburger SV             v Hertha BSC                 1-0 (0-0)
+            (1-0  Albin Ekdal 77')
+
+▪ 24. Spieltag
+Fri Mar 10
+  20:30  Bayer 04 Leverkusen      v SV Werder Bremen           1-1 (1-0)
+            (1-0  Volland 7'
+             1-1  Pizarro 79')
+Sat Mar 11
+  15:30  Hertha BSC               v Borussia Dortmund          2-1 (1-0)
+            (1-0  Kalou 11'
+             1-1  Aubameyang 55'
+             2-1  Plattenhardt 71')
+         SV Darmstadt 98          v 1. FSV Mainz 05            2-1 (2-1)
+            (1-0  Sulu 5'
+             2-0  Sam 13'
+             2-1  N.N. 45+0')
+         RB Leipzig               v VfL Wolfsburg              0-1 (0-1)
+            (0-1  Mario Gomez 9')
+         SC Freiburg              v TSG Hoffenheim             1-1 (0-0)
+            (1-0  Philipp 56' (p)
+             1-1  A. Kramaric 60')
+         FC Bayern München        v Eintracht Frankfurt        3-0 (2-0)
+            (1-0  Robert Lewandowski 39'
+             2-0  Douglas Costa 41'
+             3-0  Robert Lewandowski 55')
+  18:30  FC Ingolstadt 04         v 1. FC Köln                 2-2 (1-1)
+            (0-1  Modeste 15' (p)
+             1-1  Lezcano 42'
+             1-2  Modeste 60'
+             2-2  Bregerie 69')
+Sun Mar 12
+  15:30  FC Schalke 04            v FC Augsburg                3-0 (3-0)
+            (1-0  Burgstaller 4'
+             2-0  Burgstaller 29'
+             3-0  Caligiuri 35')
+  17:30  Hamburger SV             v Borussia Mönchengladbach   2-1 (1-1)
+            (0-1  Christensen 23'
+             1-1  Kostic 36'
+             2-1  Bobby Wood 80')
+
+▪ 25. Spieltag
+Fri Mar 17
+  20:30  Borussia Dortmund        v FC Ingolstadt 04           1-0 (1-0)  @ Signal-Iduna-Park, Dortmund,  Att: 81360
+            (1-0  Pierre-Emerick Aubameyang 14')
+Sat Mar 18
+  15:30  TSG Hoffenheim           v Bayer 04 Leverkusen        1-0 (0-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 28117
+            (1-0  Sandro Wagner 62')
+         1. FC Köln               v Hertha BSC                 4-2 (3-0)  @ Rhein-Energie-Stadion, Köln,  Att: 48500
+            (1-0  Yuya Osako 6'
+             2-0  Anthony Modeste 35'
+             3-0  Anthony Modeste 37'
+             3-1  Vedad Ibisevic 50' (p)
+             4-1  Anthony Modeste 63'
+             4-2  John Brooks Jr. 69')
+         VfL Wolfsburg            v SV Darmstadt 98            1-0 (1-0)  @ Volkswagen-Arena, Wolfsburg,  Att: 28104
+            (1-0  Mario Gomez 45+0')
+         FC Augsburg              v SC Freiburg                1-1 (1-1)  @ WWK-Arena, Augsburg,  Att: 28843
+            (0-1  Florian Niederlechner 30'
+             1-1  Konstantinos Stafylidis 38')
+         SV Werder Bremen         v RB Leipzig                 3-0 (1-0)  @ Weser-Stadion, Bremen,  Att: 41384
+            (1-0  Zlatko Junuzovic 34'
+             2-0  Florian Grillitsch 59'
+             3-0  N.N. 90')
+  18:30  Eintracht Frankfurt      v Hamburger SV               0-0 (0-0)  @ Commerzbank-Arena, Frankfurt,  Att: 51500
+Sun Mar 19
+  15:30  1. FSV Mainz 05          v FC Schalke 04              0-1 (0-0)  @ Opel-Arena, Mainz,  Att: 30847
+            (0-1  Kolasinac 50')
+  17:30  Borussia Mönchengladbach v FC Bayern München          0-1 (0-0)  @ Borussia-Park, Mönchengladbach,  Att: 54014
+            (0-1  Thomas Müller 63')
+
+▪ 26. Spieltag
+Fri Mar 31
+  20:30  Hertha BSC               v TSG Hoffenheim             1-3 (1-1)  @ Olympiastadion, Berlin,  Att: 40000
+            (1-0  Peter Pekarík 32'
+             1-1  A. Kramaric 39' (p)
+             1-2  N. Süle 76'
+             1-3  A. Kramaric 86')
+Sat Apr 1
+  15:30  FC Schalke 04            v Borussia Dortmund          1-1 (0-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 62271
+            (0-1  Pierre-Emerick Aubameyang 53'
+             1-1  N.N. 77')
+         Hamburger SV             v 1. FC Köln                 2-1 (1-1)  @ Volksparkstadion, Hamburg,  Att: 57000
+            (1-0  Nicolai Müller 13'
+             1-1  Jojic 25'
+             2-1  Lewis Holtby 90+1')
+         FC Bayern München        v FC Augsburg                6-0 (2-0)  @ Allianz Arena, München,  Att: 75000
+            (1-0  Robert Lewandowski 17'
+             2-0  Thomas Müller 36'
+             3-0  Robert Lewandowski 55'
+             4-0  Thiago 62'
+             5-0  Robert Lewandowski 79'
+             6-0  Thomas Müller 80')
+         SC Freiburg              v SV Werder Bremen           2-5 (0-1)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (0-1  Max Kruse 21'
+             0-2  Thomas Delaney 45'
+             0-3  Thomas Delaney 48'
+             1-3  Nils Petersen 64'
+             1-4  Fin Bartels 71'
+             2-4  V. Grifo 77'
+             2-5  Thomas Delaney 86')
+         RB Leipzig               v SV Darmstadt 98            4-0 (1-0)  @ Red Bull Arena, Leipzig,  Att: 41000
+            (1-0  Naby Keita 13'
+             2-0  Emil Forsberg 67'
+             3-0  Willi Orban 79'
+             4-0  Naby Keita 80')
+  18:30  Eintracht Frankfurt      v Borussia Mönchengladbach   0-0 (0-0)  @ Commerzbank-Arena, Frankfurt,  Att: 51500
+Sun Apr 2
+  15:30  FC Ingolstadt 04         v 1. FSV Mainz 05            2-1 (1-0)  @ Audi Sportpark, Ingolstadt,  Att: 14000
+            (1-0  Romain Bregerie 10'
+             1-1  Levin Öztunali 71'
+             2-1  Florent Hadergjonaj 73')
+  17:30  Bayer 04 Leverkusen      v VfL Wolfsburg              3-3 (1-0)  @ BayArena, Leverkusen,  Att: 28000
+            (1-0  Karim Bellarabi 40'
+             2-0  Kevin Volland 65'
+             2-1  Mario Gomez 80'
+             2-2  Mario Gomez 83'
+             2-3  Mario Gomez 87' (p)
+             3-3  Kai Havertz 89')
+
+▪ 27. Spieltag
+Tue Apr 4
+  20:00  TSG Hoffenheim           v FC Bayern München          1-0 (1-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 30150
+            (1-0  A. Kramaric 21')
+         SV Werder Bremen         v FC Schalke 04              3-0 (1-0)  @ Weser-Stadion, Bremen,  Att: 42100
+            (1-0  Gebre Selassie 24'
+             2-0  Max Kruse 76' (p)
+             3-0  Eggestein 80')
+         Borussia Dortmund        v Hamburger SV               3-0 (1-0)  @ Signal Iduna Park, Dortmund,  Att: 81360
+            (1-0  Gonzalo Castro 13'
+             2-0  Kagawa 81'
+             3-0  Pierre-Emerick Aubameyang 90+2')
+         1. FC Köln               v Eintracht Frankfurt        1-0 (0-0)  @ RheinEnergieStadion, Köln,  Att: 44000
+            (1-0  Jojic 52')
+Wed Apr 5
+  20:00  VfL Wolfsburg            v SC Freiburg                0-1 (0-0)  @ Volkswagen Arena, Wolfsburg,  Att: 20500
+            (0-1  Florian Niederlechner 78')
+         1. FSV Mainz 05          v RB Leipzig                 2-3 (0-0)  @ Opel Arena, Mainz,  Att: 24000
+            (0-1  Marcel Sabitzer 48'
+             0-2  Timo Werner 52'
+             1-2  Jairo 69' (p)
+             1-3  Naby Keita 81'
+             2-3  Yoshinori Muto 90+1')
+         SV Darmstadt 98          v Bayer 04 Leverkusen        0-2 (0-1)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 15500
+            (0-1  Julian Brandt 15'
+             0-2  Kevin Volland 56')
+         Borussia Mönchengladbach v Hertha BSC                 1-0 (1-0)  @ Borussia-Park, Mönchengladbach,  Att: 43000
+            (1-0  N.N. 16')
+         FC Augsburg              v FC Ingolstadt 04           2-3 (0-2)  @ WWK Arena, Augsburg,  Att: 28000
+            (0-1  N.N. 24'
+             0-2  Almog Cohen 35'
+             0-3  Almog Cohen 67'
+             1-3  Verhaegh 76' (p)
+             2-3  Halil Altintop)
+
+▪ 28. Spieltag
+Fri Apr 7
+  20:30  Eintracht Frankfurt      v SV Werder Bremen           2-2 (0-2)  @ Commerzbank-Arena, Frankfurt,  Att: 51000
+            (0-1  Zlatko Junuzovic 37'
+             0-2  Fin Bartels 43'
+             1-2  Mijat Gacinovic 48'
+             2-2  Marco Fabian 73' (p))
+Sat Apr 8
+  15:30  Hamburger SV             v TSG Hoffenheim             2-1 (1-1)  @ Volksparkstadion, Hamburg,  Att: 55000
+            (1-0  Aaron Hunt 25'
+             1-1  A. Kramaric 35' (p)
+             2-1  Aaron Hunt 75')
+         RB Leipzig               v Bayer 04 Leverkusen        1-0 (0-0)  @ Red Bull Arena, Leipzig,  Att: 42959
+            (1-0  Yussuf Poulsen 90+3')
+         1. FC Köln               v Borussia Mönchengladbach   2-3 (1-1)  @ RheinEnergieStadion, Köln,  Att: 50000
+            (0-1  Jannik Vestergaard 13'
+             1-1  Christian Clemens 18'
+             1-2  Ibrahima Traore 55'
+             2-2  Anthony Modeste 58'
+             2-3  Lars Stindl 80')
+         SC Freiburg              v 1. FSV Mainz 05            1-0 (0-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Nils Petersen 70')
+         FC Schalke 04            v VfL Wolfsburg              4-1 (2-0)  @ Veltins-Arena, Gelsenkirchen,  Att: 60000
+            (1-0  G. Burgstaller 6'
+             2-0  Leon Goretzka 23'
+             3-0  Daniel Caligiuri 48'
+             4-0  G. Burgstaller 77'
+             4-1  Mario Gomez 79' (p))
+  18:30  FC Bayern München        v Borussia Dortmund          4-1 (2-1)  @ Allianz Arena, München,  Att: 75000
+            (1-0  Ribery 4'
+             2-0  Robert Lewandowski 10'
+             2-1  R. Guerreiro 20'
+             3-1  Arjen Robben 49'
+             4-1  Robert Lewandowski 68' (p))
+Sun Apr 9
+  15:30  Hertha BSC               v FC Augsburg                2-0 (2-0)  @ Olympiastadion, Berlin,  Att: 40000
+            (1-0  Brooks 12'
+             2-0  Valentin Stocker 37')
+  17:30  FC Ingolstadt 04         v SV Darmstadt 98            3-2 (1-2)  @ Audi Sportpark, Ingolstadt,  Att: 15000
+            (1-0  P.Groß 20'
+             1-1  Mario Vrancic 34'
+             1-2  Mario Vrancic 39' (p)
+             2-2  Almog Cohen 68'
+             3-2  Suttner Markus 72')
+
+▪ 29. Spieltag
+Sat Apr 15
+  15:30  VfL Wolfsburg            v FC Ingolstadt 04           3-0 (1-0)  @ Volkswagen Arena, Wolfsburg,  Att: 23000
+            (1-0  Suttner Markus 45' (og)
+             2-0  Yunus Malli 68'
+             3-0  Mario Gomez 80')
+         Borussia Dortmund        v Eintracht Frankfurt        3-1 (2-1)  @ Signal Iduna Park, Dortmund,  Att: 81360
+            (1-0  Marco Reus 2'
+             1-1  Marco Fabian 23'
+             2-1  Sokratis 35'
+             3-1  Aubameyang 86')
+         RB Leipzig               v SC Freiburg                4-0 (2-0)  @ Red Bull Arena, Leipzig,  Att: 40000
+            (1-0  Yussuf Poulsen 36'
+             2-0  Timo Werner 42'
+             3-0  Naby Keita 51'
+             4-0  N.N. 90')
+         TSG Hoffenheim           v Borussia Mönchengladbach   5-3 (2-2)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 30150
+            (1-0  Adam Szalai 9'
+             2-0  Adam Szalai 24'
+             2-1  Jannik Vestergaard 31'
+             2-2  Lars Stindl 35'
+             3-2  Kerem Demirbay 58'
+             4-2  Mark Uth 75'
+             4-3  Mahmoud Dahoud 78'
+             5-3  Kerem Demirbay 89')
+         1. FSV Mainz 05          v Hertha BSC                 1-0 (1-0)  @ Opel Arena, Mainz,  Att: 28500
+            (1-0  Latza 45')
+         FC Augsburg              v 1. FC Köln                 2-1 (2-0)  @ WWK Arena, Augsburg,  Att: 28000
+            (1-0  Hinteregger 5'
+             2-0  Verhaegh 23' (p)
+             2-1  Sörensen 65')
+  18:30  Bayer 04 Leverkusen      v FC Bayern München          0-0 (0-0)  @ BayArena, Leverkusen,  Att: 30210
+Sun Apr 16
+  15:30  SV Werder Bremen         v Hamburger SV               2-1 (1-1)  @ Weser-Stadion, Bremen,  Att: 42100
+            (0-1  Michael Gregoritsch 6'
+             1-1  Max Kruse 41'
+             2-1  N.N. 75')
+  17:30  SV Darmstadt 98          v FC Schalke 04              2-1 (1-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (1-0  Mario Vrancic 11'
+             1-1  N.N. 75'
+             2-1  Jerome Gondorf 90+3')
+
+▪ 30. Spieltag
+Fri Apr 21
+  20:30  1. FC Köln               v TSG Hoffenheim             1-1 (0-0)  @ RheinEnergieStadion, Köln,  Att: 48000
+            (0-0  N.N.
+             1-0  Leonardo Bittencourt 58'
+             1-1  Kerem Demirbay 90+4')
+Sat Apr 22
+  15:30  Eintracht Frankfurt      v FC Augsburg                3-1 (0-1)  @ Commerzbank-Arena, Frankfurt,  Att: 50000
+            (0-1  Jeffrey Gouweleeuw 9'
+             1-1  Marco Fabian 78'
+             2-1  Marco Fabian 87'
+             3-1  N.N. 90+1')
+         FC Ingolstadt 04         v SV Werder Bremen           2-4 (1-1)  @ Audi Sportpark, Ingolstadt,  Att: 15200
+            (1-0  Dario Lezcano 32'
+             1-1  Max Kruse 45' (p)
+             2-1  P.Groß 62' (p)
+             2-2  Max Kruse 81'
+             2-3  Max Kruse 87'
+             2-4  Max Kruse 90+4')
+         Hamburger SV             v SV Darmstadt 98            1-2 (0-0)  @ Volksparkstadion, Hamburg,  Att: 54000
+            (0-1  Sulu 51'
+             0-2  N.N. 53'
+             1-2  Holland 90+3' (og))
+         FC Bayern München        v 1. FSV Mainz 05            2-2 (1-2)  @ Allianz Arena, München,  Att: 75000
+            (0-1  Bojan 3'
+             1-1  Arjen Robben 15'
+             1-2  Brosinski 40' (p)
+             2-2  Thiago 73')
+         Hertha BSC               v VfL Wolfsburg              1-0 (0-0)  @ Olympiastadion, Berlin,  Att: 40000
+            (1-0  Vedad Ibisevic 59')
+  18:30  Borussia Mönchengladbach v Borussia Dortmund          2-3 (1-1)  @ Borussia-Park, Mönchengladbach,  Att: 54014
+            (0-1  Marco Reus 10' (p)
+             1-1  Lars Stindl 43' (p)
+             2-1  Schmelzer 48' (og) (p)
+             2-2  Pierre-Emerick Aubameyang 59'
+             2-3  R. Guerreiro 87')
+Sun Apr 23
+  15:30  SC Freiburg              v Bayer 04 Leverkusen        2-1 (1-0)  @ Schwarzwald-Stadion, Freiburg,  Att: 24000
+            (1-0  Nils Petersen 11'
+             1-1  Kevin Volland 60' (p)
+             2-1  Stenzel 89')
+  17:30  FC Schalke 04            v RB Leipzig                 1-1 (0-1)  @ Veltins-Arena, Gelsenkirchen,  Att: 61000
+            (0-1  Timo Werner 14'
+             1-1  Klaas-Jan Huntelaar 46')
+
+▪ 31. Spieltag
+Fri Apr 28
+  20:30  Bayer 04 Leverkusen      v FC Schalke 04              1-4 (0-3)  @ BayArena, Leverkusen,  Att: 29000
+            (0-1  G. Burgstaller 6'
+             0-2  Höwedes 10'
+             0-3  Schöpf 18'
+             0-4  G. Burgstaller 50'
+             1-4  Kießling 69')
+Sat Apr 29
+  15:30  SV Werder Bremen         v Hertha BSC                 2-0 (2-0)  @ Weser-Stadion, Bremen,  Att: 42000
+            (1-0  Max Kruse 10'
+             2-0  Max Kruse 16')
+         Borussia Dortmund        v 1. FC Köln                 0-0 (0-0)  @ Signal Iduna Park, Dortmund,  Att: 81360
+         RB Leipzig               v FC Ingolstadt 04           0-0 (0-0)  @ Red Bull Arena, Leipzig,  Att: 41053
+         SV Darmstadt 98          v SC Freiburg                3-0 (2-0)  @ Jonathan-Heimes-Stadion am Böllenfalltor, Darmstadt,  Att: 17400
+            (1-0  N.N. 22'
+             2-0  Jerome Gondorf 45'
+             3-0  Sven Schipplock 65')
+         1. FSV Mainz 05          v Borussia Mönchengladbach   1-2 (0-1)  @ Opel Arena, Mainz,  Att: 34000
+            (0-1  Lars Stindl 31'
+             0-2  Schulz 46'
+             1-2  Yoshinori Muto 89')
+  18:30  VfL Wolfsburg            v FC Bayern München          0-6 (0-3)  @ Volkswagen Arena, Wolfsburg,  Att: 30000
+            (0-1  David Alaba 19'
+             0-2  Robert Lewandowski 37'
+             0-3  Robert Lewandowski 45'
+             0-4  Arjen Robben 67'
+             0-5  Thomas Müller 80'
+             0-6  J. Kimmich 85')
+Sun Apr 30
+  15:30  FC Augsburg              v Hamburger SV               4-0 (2-0)  @ WWK Arena, Augsburg,  Att: 30660
+            (1-0  Halil Altintop 28'
+             2-0  Halil Altintop 42'
+             3-0  N.N. 76'
+             4-0  Raúl Bobadilla 85')
+  17:30  TSG Hoffenheim           v Eintracht Frankfurt        1-0 (0-0)  @ WIRSOL Rhein-Neckar-Arena, Sinsheim,  Att: 30150
+            (1-0  Hübner 90')
+
+▪ 32. Spieltag
+Fri May 5
+  20:30  1. FC Köln               v SV Werder Bremen           4-3 (3-2)  @ RheinEnergieStadion, Köln,  Att: 50000
+            (1-0  Anthony Modeste 14'
+             2-0  Leonardo Bittencourt 29'
+             2-1  Fin Bartels 35'
+             2-2  Gebre Selassie 40'
+             3-2  Simon Zoller 44'
+             4-2  Anthony Modeste 47'
+             4-3  S. Gnabry 62')
+Sat May 6
+  15:30  Eintracht Frankfurt      v VfL Wolfsburg              0-2 (0-0)
+            (0-1  Daniel Didavi 49'
+             0-2  Mario Gomez 63')
+         Borussia Mönchengladbach v FC Augsburg                1-1 (0-0)
+            (0-1  Alfred Finnbogason 57'
+             1-1  Hahn 90+4')
+         FC Bayern München        v SV Darmstadt 98            1-0 (1-0)
+            (1-0  Juan Bernat 18')
+         Borussia Dortmund        v TSG Hoffenheim             2-1 (1-0)
+            (1-0  Marco Reus 4'
+             2-0  Pierre-Emerick Aubameyang 82'
+             2-1  A. Kramaric 85' (p))
+         FC Ingolstadt 04         v Bayer 04 Leverkusen        1-1 (0-0)
+            (1-0  N.N. 73'
+             1-1  Kai Havertz 76')
+  18:30  Hertha BSC               v RB Leipzig                 1-4 (0-1)
+            (0-1  Timo Werner 12'
+             0-2  Timo Werner 54'
+             1-2  R. Khedira 85' (og)
+             1-3  Davie Selke 89'
+             1-4  Davie Selke 90')
+Sun May 7
+  15:30  Hamburger SV             v 1. FSV Mainz 05            0-0 (0-0)  @ Volksparkstadion, Hamburg
+  17:30  SC Freiburg              v FC Schalke 04              2-0 (2-0)
+            (1-0  Florian Niederlechner 22'
+             2-0  Florian Niederlechner 31' (p))
+
+▪ 33. Spieltag
+Sat May 13
+  15:30  FC Augsburg              v Borussia Dortmund          1-1 (1-1)
+            (1-0  Alfred Finnbogason 29'
+             1-1  Pierre-Emerick Aubameyang 32')
+         VfL Wolfsburg            v Borussia Mönchengladbach   1-1 (0-1)
+            (0-1  Jannik Vestergaard 24'
+             1-1  Mario Gomez 58')
+         SV Darmstadt 98          v Hertha BSC                 0-2 (0-2)
+            (0-1  Salomon Kalou 15'
+             0-2  Junior Torunarigha 27' (p))
+         Bayer 04 Leverkusen      v 1. FC Köln                 2-2 (0-1)
+            (0-1  Jojic 15'
+             0-2  N.N. 50'
+             1-2  Kießling 60'
+             2-2  Joel Pohjanpalo 71')
+         FC Schalke 04            v Hamburger SV               1-1 (1-0)
+            (1-0  G. Burgstaller 25'
+             1-1  Lasogga 90+2')
+         SC Freiburg              v FC Ingolstadt 04           1-1 (1-1)
+            (1-0  Maximilian Philipp 31'
+             1-1  Dario Lezcano 44')
+         SV Werder Bremen         v TSG Hoffenheim             3-5 (0-3)
+            (0-1  Szalai 8'
+             0-2  A. Kramaric 11'
+             0-3  Steven Zuber 40'
+             0-4  A. Kramaric 49'
+             0-5  Bicakcic 52'
+             1-5  Gebre Selassie 61'
+             2-5  Bargfrede 86'
+             3-5  Robert Bauer 90')
+         RB Leipzig               v FC Bayern München          4-5 (2-1)
+            (1-0  Marcel Sabitzer 2'
+             1-1  Robert Lewandowski 17' (p)
+             2-1  Timo Werner 29' (p)
+             3-1  Yussuf Poulsen 47'
+             3-2  Thiago 60'
+             4-2  Timo Werner 66'
+             4-3  Robert Lewandowski 84'
+             4-4  David Alaba 90+1'
+             4-5  Arjen Robben 90+5')
+         1. FSV Mainz 05          v Eintracht Frankfurt        4-2 (0-1)
+            (0-1  Hrgota 43'
+             0-2  Haris Seferovic 50'
+             1-2  Jhon Córdoba 61'
+             2-2  Stefan Bell 62'
+             3-2  Yoshinori Muto 76'
+             4-2  Pablo De Blasis 90+3' (p))
+
+▪ 34. Spieltag
+Sat May 20
+  15:30  Hertha BSC               v Bayer 04 Leverkusen        2-6 (0-3)
+            (0-1  Javier Hernandez 5'
+             0-2  Kai Havertz 31'
+             0-3  Kai Havertz 45'
+             0-4  Kießling 64'
+             1-4  Mitchell Weiser 71'
+             1-5  Aranguiz 81'
+             1-6  Allagui 86'
+             2-6  Joel Pohjanpalo 90')
+         Eintracht Frankfurt      v RB Leipzig                 2-2 (0-1)
+            (0-1  Marcel Sabitzer 25'
+             0-2  Yussuf Poulsen 56'
+             1-2  N.N. 83'
+             2-2  D. Blum 90')
+         FC Ingolstadt 04         v FC Schalke 04              1-1 (1-1)  @ Audi-Sportpark, Ingolstadt,  Att: 15200
+            (0-1  N.N. 2'
+             1-1  Pascal Groß 41')
+         1. FC Köln               v 1. FSV Mainz 05            2-0 (1-0)
+            (1-0  Hector 43'
+             2-0  Yuya Osako 87')
+         Hamburger SV             v VfL Wolfsburg              2-1 (1-1)
+            (0-1  Knoche 23'
+             1-1  Kostic 32'
+             2-1  L. Waldschmidt 88')
+         TSG Hoffenheim           v FC Augsburg                0-0 (0-0)
+         Borussia Dortmund        v SV Werder Bremen           4-3 (2-1)
+            (0-1  Junuzovic 7'
+             1-1  Marco Reus 32'
+             2-1  Aubameyang 42'
+             2-2  Bartels 46'
+             2-3  Kruse 68'
+             3-3  Marco Reus 75' (p)
+             4-3  Aubameyang 89' (p))
+         Borussia Mönchengladbach v SV Darmstadt 98            2-2 (0-0)
+            (0-0  N.N.
+             1-0  Thorgan Hazard 50'
+             2-0  Schipplock 62'
+             2-1  Raffael 65'
+             2-2  Marcel Heller 90')
+         FC Bayern München        v SC Freiburg                4-1 (1-0)
+            (1-0  Arjen Robben 4'
+             2-0  Arturo Vidal 73'
+             2-1  Nils Petersen 76'
+             3-1  Ribery 90'
+             4-1  J. Kimmich 90')
